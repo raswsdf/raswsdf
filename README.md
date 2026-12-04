@@ -12,18 +12,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
 ## Hi there 👋
-Computer Science Student  
-Interested in backend systems, databases, and networking.
+
+I'm a computer science student building backend systems.
+Currently interested in server infrastructure, deployment, and network operations.
 
 
-## Tech Stack
-![Java](https://img.shields.io/badge/Java-000000?logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-000000?logo=springboot&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-000000?logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-000000?logo=firebase&logoColor=white)
+| GitHub Languages | Tech Stack |
+| --- | --- |
+| <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raswsdf&theme=github_dark" width="275" alt="GitHub languages by commit"> | ![Linux (Ubuntu)](https://img.shields.io/badge/Linux%20%28Ubuntu%29-000000?style=flat-square&logo=ubuntu&logoColor=E95420) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-000000?style=flat-square&logo=docker&logoColor=78AAFF) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-000000?style=flat-square&logo=githubactions&logoColor=70ACFF) ![Wireshark](https://img.shields.io/badge/Wireshark-000000?style=flat-square&logo=wireshark&logoColor=70C3FF)<br>![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=39C5AC) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-000000?style=flat-square&logo=springboot&logoColor=6DB33F) ![Spring Security](https://img.shields.io/badge/Spring%20Security-000000?style=flat-square&logo=springsecurity&logoColor=6DB33F) ![Testcontainers](https://img.shields.io/badge/Testcontainers-000000?style=flat-square&logo=testcontainers&logoColor=78AAFF)<br>![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=78AAFF) ![MySQL](https://img.shields.io/badge/MySQL-000000?style=flat-square&logo=mysql&logoColor=70C3FF) ![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=FFCA28) |
 
-## Languages
-![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raswsdf&theme=github_dark)
+<details>
+<summary>GitHub Activity</summary>
+
+![GitHub activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=raswsdf&theme=github_dark)
+
+</details>
